@@ -182,3 +182,16 @@
     border-right-color: var(--border);
   }
 }
+
+
+.main-content {
+  flex: 1;
+  background-color: hsl(var(--bg));
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(var(--bg));
+}
